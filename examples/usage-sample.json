@@ -1,0 +1,15 @@
+{
+  "value": [
+    {
+      "id": "/subscriptions/<sub>/resourceGroups/rg1/providers/Microsoft.Compute/virtualMachines/vm1/providers/Microsoft.Commerce/UsageAggregates/1",
+      "properties": {
+        "usageStartTime": "2025-08-01T00:00:00Z",
+        "usageEndTime": "2025-08-01T01:00:00Z",
+        "meterId": "<anon-meter>",
+        "quantity": 1.0,
+        "unitOfMeasure": "Hours",
+        "resourceId": "/subscriptions/<sub>/resourceGroups/rg1/providers/Microsoft.Compute/virtualMachines/vm1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Ignore temporary and sensitive files
+raw_usage.json
+*.env
+.env
+.env.local
+azure_credentials.json
+secrets.json
+output*.json
+usage_all.json
+usage.json
+*.pem
+*.pfx
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
